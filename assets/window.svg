@@ -113,7 +113,6 @@
 <text x="50" y="461" text-anchor="end" fill="#000000" class="sm">Wed</text>
 <text x="50" y="489" text-anchor="end" fill="#000000" class="sm">Fri</text>
 <text x="58" y="405" fill="#000000" class="sm">Dec</text>
-<rect x="58" y="466" width="11" height="11" fill="#e4e4e4"/>
 <rect x="58" y="480" width="11" height="11" fill="#e4e4e4"/>
 <rect x="58" y="494" width="11" height="11" fill="#e4e4e4"/>
 <rect x="72" y="410" width="11" height="11" fill="#e4e4e4"/>
@@ -489,7 +488,8 @@
 <rect x="786" y="438" width="11" height="11" fill="#4da6a6"/>
 <rect x="786" y="452" width="11" height="11" fill="#008080"/>
 <rect x="786" y="466" width="11" height="11" fill="#004848"/>
-<rect x="786" y="480" width="11" height="11" fill="#e4e4e4"/>
+<rect x="786" y="480" width="11" height="11" fill="#004848"/>
+<rect x="786" y="494" width="11" height="11" fill="#e4e4e4"/>
 <text x="695" y="524" fill="#000000" class="sm">Less</text>
 <rect x="725" y="514" width="11" height="11" fill="#e4e4e4"/>
 <rect x="740" y="514" width="11" height="11" fill="#99cccc"/>
@@ -501,12 +501,12 @@
 <path d="M297.5 552V571.5H8" stroke="#ffffff" fill="none" shape-rendering="crispEdges"/>
 <path d="M9.5 571V553.5H297" stroke="#808080" fill="none" shape-rendering="crispEdges"/>
 <path d="M296.5 553V570.5H9" stroke="#c0c0c0" fill="none" shape-rendering="crispEdges"/>
-<text x="14" y="566" fill="#000000" class="ui">1764 contributions, last 365 days</text>
+<text x="14" y="566" fill="#000000" class="ui">1795 contributions, last 365 days</text>
 <path d="M300.5 572V552.5H450" stroke="#000000" fill="none" shape-rendering="crispEdges"/>
 <path d="M449.5 552V571.5H300" stroke="#ffffff" fill="none" shape-rendering="crispEdges"/>
 <path d="M301.5 571V553.5H449" stroke="#808080" fill="none" shape-rendering="crispEdges"/>
 <path d="M448.5 553V570.5H301" stroke="#c0c0c0" fill="none" shape-rendering="crispEdges"/>
-<text x="306" y="566" fill="#000000" class="ui">156 active days</text>
+<text x="306" y="566" fill="#000000" class="ui">157 active days</text>
 <path d="M452.5 572V552.5H602" stroke="#000000" fill="none" shape-rendering="crispEdges"/>
 <path d="M601.5 552V571.5H452" stroke="#ffffff" fill="none" shape-rendering="crispEdges"/>
 <path d="M453.5 571V553.5H601" stroke="#808080" fill="none" shape-rendering="crispEdges"/>
