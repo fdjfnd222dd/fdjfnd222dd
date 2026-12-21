@@ -66,7 +66,7 @@
 <text x="24" y="110" fill="#ffffff" class="ui">goodix-550c-linux-debian</text>
 <text x="214" y="110" fill="#ffffff" class="ui">Working fingerprint reader on Linux</text>
 <text x="618" y="110" fill="#ffffff" class="ui">Python</text>
-<text x="718" y="110" fill="#ffffff" class="ui num">3</text>
+<text x="718" y="110" fill="#ffffff" class="ui num">4</text>
 <text x="24" y="130" fill="#000000" class="ui">ctop-tui</text>
 <text x="214" y="130" fill="#000000" class="ui">btop-style terminal dashboard</text>
 <text x="618" y="130" fill="#000000" class="ui">Python</text>
@@ -492,6 +492,7 @@
 <rect x="772" y="500" width="11" height="11" fill="#e4e4e4"/>
 <rect x="772" y="514" width="11" height="11" fill="#e4e4e4"/>
 <rect x="786" y="430" width="11" height="11" fill="#e4e4e4"/>
+<rect x="786" y="444" width="11" height="11" fill="#e4e4e4"/>
 <text x="695" y="544" fill="#000000" class="sm">Less</text>
 <rect x="725" y="534" width="11" height="11" fill="#e4e4e4"/>
 <rect x="740" y="534" width="11" height="11" fill="#99cccc"/>
